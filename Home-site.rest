@@ -1,0 +1,9 @@
+# Welcome to the kneter.github.io wiki!
+* i try to make a website
+* i try ember.js 
+
+##
+
+----
+
+ i olay around with ESPHOme and GL-inet
